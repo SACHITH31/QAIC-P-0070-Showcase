@@ -1,33 +1,33 @@
-# Selected website screenshots
+# Website screenshot gallery
 
-Six historical captures from the verified local UI-01B demonstration were selected for public viewing. They have been re-encoded to remove image metadata. The original full screenshot collection remains private. The public selection excludes request-inspector records, identifiers, account forms, individual model scores and raw logs.
+Six reviewed historical browser captures from the verified UI-01B local demonstration. They have been re-encoded to remove image metadata. The full screenshot collection remains private. No account forms, individual request-score records, request-inspector identifiers or raw logs are included.
 
-## FORM & CIRCUIT
+![How the three interfaces connect](../assets/visuals/current-system.svg)
 
-**Storefront homepage**
+## FORM & CIRCUIT — Ordinary application activity
 
-![Storefront home](form-and-circuit/home.png)
+The storefront generates normal browsing and simulated shopping interactions. No real payments or credentials are collected.
 
-**Product collection**
+| Home | Product collection |
+|---|---|
+| [![Home](form-and-circuit/home.png)](form-and-circuit/home.png) | [![Collection](form-and-circuit/collection.png)](form-and-circuit/collection.png) |
 
-![Product collection](form-and-circuit/collection.png)
+[View mobile storefront](form-and-circuit/mobile-home.png).
 
-[View mobile storefront](form-and-circuit/mobile-home.png)
+## SIGNAL LAB — Controlled local testing
 
-## SIGNAL LAB
+![Signal Lab workspace](signal-lab/workspace.png)
 
-**Controlled request-testing workspace**
+The workspace is designed for approved local normal-traffic scenarios. This capture shows the ready state, not a completed attack test.
 
-![Signal Lab](signal-lab/workspace.png)
+## OBSIDIAN — Monitoring and research
 
-## OBSIDIAN
+![Security monitoring overview](obsidian/overview.png)
 
-**Historical monitoring overview** — counters show a local demonstration capture, not current measurements.
+Historical local demonstration counters and research information. Values are not live public traffic measurements.
 
-![Monitoring overview](obsidian/overview.png)
+![Educational Quantum Lab](obsidian/quantum-lab.png)
 
-**Quantum Lab** — educational circuit illustration only. No quantum experiment result is displayed.
+The quantum page is an educational illustration. It does not display results from a trained quantum classifier.
 
-![Quantum Lab](obsidian/quantum-lab.png)
-
-[Demonstration guide](../docs/demo-guide.md) · [Home](../README.md)
+[Demonstration guide](../docs/demo-guide.md) · [Visual summary](../docs/visual-summary.md) · [Home](../README.md)

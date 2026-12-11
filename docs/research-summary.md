@@ -1,44 +1,62 @@
-# Research summary
+# AI research | Evidence and interpretation
 
-This page publishes aggregate evidence only. It does not distribute dataset records, fitted model artifacts, thresholds, predictions, source code or unpublished implementation details.
+All figures are aggregate, previously reported research results. No dataset records, trained artifacts, individual predictions, actual decision cutoffs or software implementation are distributed.
 
-## Datasets
+## 1. Dataset evidence
 
-| Dataset | Purpose | Published license |
+| Dataset | Role | Published license |
 |---|---|---|
-| [ModSec-WP v2](https://zenodo.org/records/21872151) | Primary labelled HTTP research dataset | CC BY 4.0 |
+| [ModSec-WP v2](https://zenodo.org/records/21872151) | Primary labelled HTTP dataset | CC BY 4.0 |
 | [Thirty-Day HTTP v1](https://zenodo.org/records/17178461) | External WAF-selected diagnostic | CC BY 4.0 |
 
-The primary workbook contained 108,883 records before preparation. The grouped training partition contained 17,762 rows across 391 observed request templates. Historical development validation contained 207 rows. The original final test partition remains locked.
-
-The external diagnostic evaluated 130,298 WAF-selected requests across 14,962 observed external templates after exclusions. Publisher checksums were verified for the acquired archives. The project has not yet established an approved independent legitimate-traffic cohort.
-
-Dataset attribution: Eko Sakti Pramukantoro, *WordPress Web Attack Audit Log Dataset (ModSec-WP)* v2, linked Zenodo deposit; Geza Lucz, Thirty-Day HTTP v1, linked Zenodo deposit. See also the [collection and anonymization paper](https://www.mdpi.com/2306-5729/10/11/186). The original publishers retain their dataset terms.
-
-## Classical AI findings
-
-Multiple classical models have been trained and compared. The existing local demonstration uses a verified histogram gradient boosting research candidate.
-
-| Historical Phase 03B development metric | Result |
+| Primary dataset | Count |
 |---|---:|
-| Precision | 96.55% |
-| Recall | 39.44% |
-| F1 | 56.00% |
-| Average precision | 89.81% |
-| Observed false-positive rate | 0.74% |
+| Original records | 108,883 |
+| Prepared training rows | 17,762 |
+| Training request templates | 391 |
+| Historical development validation rows | 207 |
 
-These measurements concern a small historical development partition, not independent deployment performance. The low recall and unstable threshold transfer are important limitations.
+The original final test remains locked. Acquired archives were verified against publisher checksums. A privacy-reviewed independent legitimate-traffic cohort is still unavailable.
 
-The later internal grouped assessment compared additional representations and models. Some request-level metrics were high, but repeated templates made those results insufficient to establish broad detection capability.
+## 2. Classical model findings
 
-## External diagnostic
+The current local demo uses an existing verified histogram gradient boosting candidate. Multiple classical models were trained and compared.
 
-Six frozen classical models were assessed against the external WAF-selected cohort. The full and four-component linear research references had 84.58% and 85.65% request coverage respectively at the original 5% calibration target. These figures describe agreement with WAF-selected traffic, not confirmed malicious recall, accuracy or realized external FPR. The cohort lacks independently verified normal traffic and confirmed malicious ground truth.
+![Phase 03B historical development metrics and Phase 03D external coverage, separate panels](../assets/visuals/research-evidence.svg)
 
-The study therefore establishes limited external diagnostic evidence, not production effectiveness. The system remains monitor-only.
+### Historical Phase 03B development validation
 
-## Engineering verification
+| Metric | Value | Meaning |
+|---|---:|---|
+| Precision | 96.55% | Share of flagged rows that were labelled attacks |
+| Recall | 39.44% | Share of labelled attack rows flagged |
+| F1 | 56.00% | Harmonic mean of precision and recall |
+| Average precision | 89.81% | Summary of precision–recall ranking |
+| Observed FPR | 0.74% | Share of labelled normal rows incorrectly flagged |
 
-Phase 03D reported 49 passing Python tests, passing dependency checks, TypeScript and three frontend builds. The previous UI review covered 64 page/viewport combinations. No new model training or tests were executed to create this public showcase.
+These are historical development measurements on a small cohort. High precision does not mean high recall or deployment accuracy. Low recall and unstable threshold transfer are important limitations. Phase 03C internal grouped assessment found that repeated templates could make request-level metrics appear stronger than template-level results.
 
-[Current status](project-status.md) · [Roadmap](roadmap.md) · [Home](../README.md)
+## 3. Independent diagnostic (Phase 03D)
+
+Six frozen classical models were assessed on **130,298 WAF-selected requests across 14,962 observed external templates**.
+
+| Research reference | Request coverage |
+|---|---:|
+| Full linear | 84.58% |
+| Four-component linear | 85.65% |
+
+Both figures use the original 5% calibration target, not a measured external FPR. They measure how often models flagged the WAF-selected cohort. WAF means web application firewall. A WAF selection is not independently confirmed malicious ground truth.
+
+The external cohort lacks independently verified normal traffic, so external FPR, verified malicious recall, precision, F1 and deployment effectiveness remain unavailable. Similar coverage alone does not establish the adequacy of four-dimensional features.
+
+## 4. Engineering verification
+
+Phase 03D reported 49 passing Python tests, dependency checks, TypeScript and all three frontend builds. UI-01B reviewed 64 page/viewport combinations. This showcase update did not execute new training or application tests.
+
+## 5. Scientific takeaway
+
+Classical AI is implemented; research effectiveness remains limited. A controlled quantum comparison is the next research objective, subject to feature-study results. The demo remains monitor-only.
+
+**Dataset attribution:** Eko Sakti Pramukantoro, *WordPress Web Attack Audit Log Dataset (ModSec-WP)* v2, linked Zenodo deposit; Geza Lucz, Thirty-Day HTTP v1, linked Zenodo deposit. See the [collection and anonymization paper](https://www.mdpi.com/2306-5729/10/11/186). Publisher terms apply.
+
+[Current status](project-status.md) · [FAQ](faq.md) · [Home](../README.md)

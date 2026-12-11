@@ -1,46 +1,46 @@
-# High-level architecture
+# System architecture
 
-## Implemented local demonstration
+## 1. The implemented system
 
-```mermaid
-flowchart LR
-    A[FORM & CIRCUIT storefront] --> C[Shared local API]
-    B[SIGNAL LAB normal scenarios] --> C
-    C --> D[HTTP feature representation]
-    D --> E[Classical research model]
-    E --> F[Sanitized monitoring events]
-    C --> F
-    F --> G[OBSIDIAN dashboard]
-```
+![Current local demonstration architecture](../assets/visuals/current-system.svg)
 
-The storefront and testing lab are separate interfaces. Both use the shared local service. The dashboard observes events and displays classical model research information. The service operates in monitor-only mode and is not a production security gateway.
+- FORM & CIRCUIT produces ordinary browsing and simulated shopping activity.
+- SIGNAL LAB runs approved, bounded normal-traffic scenarios against the local demonstration.
+- A shared local FastAPI service processes requests and extracts compatible features for an existing classical research model.
+- OBSIDIAN displays sanitized local events, model research scores and aggregate results.
 
-Technology categories: React and TypeScript interfaces, a Python/FastAPI backend, scikit-learn classical models and Jupyter research notebooks.
+The two input applications are separate, not sequential. The dashboard observes events rather than making automatic enforcement decisions. The system is not a production reverse-proxy gateway.
 
-## Offline research
+### Technologies
 
-```mermaid
-flowchart LR
-    A[Authorized datasets] --> B[Prepare and group]
-    B --> C[Training and calibration]
-    C --> D[Separate assessment]
-    B --> E[Locked final test]
-    D --> F[Aggregate research evidence]
-```
+| Layer | Technology |
+|---|---|
+| Interfaces | React, TypeScript, Vite |
+| Local service | Python, FastAPI |
+| Classical research | scikit-learn |
+| Research visualization | Jupyter |
+| Planned quantum research | Qiskit-based simulator and authorized hardware evaluation |
 
-The original final test stays isolated. External datasets are offline diagnostic inputs, never replayed against real sites.
-
-## Planned quantum comparison
+## 2. Offline research workflow
 
 ```mermaid
-flowchart LR
-    A[Prepared compact features] --> B[Matched classical controls]
-    A --> C[Planned quantum simulator]
-    B --> D[Comparative research evaluation]
-    C --> D
-    D --> E[Future hybrid design if supported]
+flowchart TD
+    A["Authorized HTTP datasets"] --> B["Prepare and group requests"]
+    B --> C["Training and calibration"]
+    B --> L["Locked final test"]
+    C --> D["Separate development assessment"]
+    D --> E["Aggregate research evidence"]
+    E --> F["Compare compact feature representations"]
 ```
 
-The proposed quantum work uses a small circuit and matched evaluation conditions. No trained quantum model, hardware result, automatic enforcement or quantum advantage is claimed.
+Data used for model fitting must be separate from its own assessment. External request archives are offline diagnostic inputs, never replayed against real sites. The original final test stays isolated.
 
-[Current status](project-status.md) · [Home](../README.md)
+## 3. Proposed quantum research
+
+![Planned matched classical–quantum comparison](../assets/visuals/quantum-plan.svg)
+
+The goal is to investigate whether a small quantum model adds measurable value against matched classical controls using the same eligible data, comparable inputs and evaluation conditions. Simulator experiments come first. Physical hardware validation requires authorized access and is a separate research stage.
+
+This is a proposed architecture; the quantum model and hybrid policy are not implemented or validated.
+
+[Visual summary](visual-summary.md) · [Roadmap](roadmap.md) · [Home](../README.md)

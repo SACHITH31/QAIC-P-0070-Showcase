@@ -1,20 +1,30 @@
-# Next steps and limitations
+# Research roadmap
 
-| Stage | Planned work |
-|---|---|
-| Quantum feature preparation | Complete the compact feature comparison |
-| Quantum circuit engineering | Validate a small simulator-based encoding circuit |
-| Quantum model research | Compare quantum classifiers against matched classical controls |
-| Scientific comparison | Measure performance, uncertainty and resource costs |
-| Hybrid integration | Investigate whether selective quantum analysis adds value |
-| Authorized hardware research | Obtain approved IBM Quantum access and evaluate relevant circuits |
-| Security validation | Establish independent legitimate-traffic evidence and safe decision criteria |
-| Final evaluation | Preserve the final holdout until the protocol is ready |
+## Next: quantum input preparation
 
-The existing local system remains monitor-only. External false-positive rates and verified malicious recall remain unresolved. Results from repeated request templates and WAF-derived labels must not be treated as real-world protection guarantees.
+Phase 04A is in progress. Complete the compact feature comparison and select a reproducible input representation for matched experiments. No quantum model has been trained in this snapshot.
 
-Physical quantum hardware access is subject to faculty authorization. The current prototype has not demonstrated quantum training, a quantum advantage, malware-file analysis or automatic attack blocking.
+![Planned matched quantum experiment](../assets/visuals/quantum-plan.svg)
 
-Public materials are a progress snapshot, not a final research publication. Further technical disclosure is subject to review and academic/organizer requirements.
+| Milestone | Goal | Evidence required |
+|---|---|---|
+| 04A | Compact feature preparation | Reproducible training-only comparison |
+| 04B | Small quantum circuit | Correct simulator behavior |
+| 04C | Quantum model experiments | Matched classical controls and evaluation |
+| 04D | Scientific comparison | Performance, uncertainty and resource cost |
+| 04E | Inference feasibility | Measured execution cost and latency |
+| Later hybrid research | Investigate selective quantum analysis | End-to-end evidence |
+| Authorized hardware evaluation | Use eligible IBM Quantum resources | Faculty-approved access and documented results |
+| Final security validation | Independent legitimate evidence and final assessment | Validated decision policy before enforcement |
 
-[Current status](project-status.md) · [Home](../README.md)
+## IBM Quantum
+
+The proposed initial experiments use a four-qubit simulator. Physical hardware is a later validation stage, dependent on approved access. Faculty guidance is needed on the authorized instance, available usage and experiment requirements. No credentials or account information belong in this showcase.
+
+## Current limitations
+
+External normal-traffic false-positive rates and independently verified malicious recall are unavailable. Repeated templates and WAF-derived labels limit generalization. The original final test remains locked. No quantum advantage, malware-file analysis or automatic blocking has been established.
+
+The local system remains monitor-only. Official organizer and publication requirements should be confirmed before further disclosure.
+
+[Current status](project-status.md) · [Architecture](architecture.md) · [Home](../README.md)

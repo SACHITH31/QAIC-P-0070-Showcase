@@ -1,27 +1,30 @@
 # Faculty demonstration guide
 
-The three applications have been implemented and verified locally. This public repository provides screenshots, not runnable applications.
+**Suggested duration: 5–7 minutes.** Use the screenshots here or an authorized local demonstration. No public testing endpoint is provided.
 
-| Application | What it demonstrates |
-|---|---|
-| FORM & CIRCUIT | Ordinary browsing, product selection and simulated shopping interactions |
-| SIGNAL LAB | Controlled normal-traffic scenarios and actual local execution results |
-| OBSIDIAN | Request observation, classical AI research evidence and an educational Quantum Lab |
+## Opening (30 seconds)
 
-## Suggested walkthrough
+“We have implemented classical AI modelling and three connected local interfaces. Our research investigates suspicious HTTP request patterns and whether a small quantum model can add value. We have completed an external WAF-selected diagnostic, and now we are preparing quantum input features.”
 
-1. Explain the problem: distinguishing ordinary and suspicious HTTP requests.
-2. Show the [storefront](../screenshots/form-and-circuit/home.png) and explain that it generates ordinary web activity.
-3. Show [Signal Lab](../screenshots/signal-lab/workspace.png) and explain that it runs controlled scenarios only against the local demonstration.
-4. Show the [monitoring dashboard](../screenshots/obsidian/overview.png) and explain that captured local events are real demonstration outputs, not live public traffic.
-5. Discuss the [research summary](research-summary.md), including the difference between precision, recall and external WAF-selection coverage.
-6. Show the [Quantum Lab](../screenshots/obsidian/quantum-lab.png). It is an educational screen, not a completed quantum experiment.
-7. Finish with the [next steps](roadmap.md).
+![Implemented local demonstration](../assets/visuals/current-system.svg)
 
-For a live demonstration, use the team's authorized local development environment. No public testing endpoint is provided.
+## Walkthrough
 
-## Short explanation
+| Step | Show | Explain |
+|---|---|---|
+| 1 | [Storefront](../screenshots/form-and-circuit/home.png) | Ordinary browsing and simulated shopping generate requests |
+| 2 | [Signal Lab](../screenshots/signal-lab/workspace.png) | Approved normal scenarios run against the local demo only |
+| 3 | [OBSIDIAN overview](../screenshots/obsidian/overview.png) | Real historical local request observations and classical inference |
+| 4 | [Research evidence](research-summary.md) | Actual metrics, their scope, and why validation continues |
+| 5 | [Quantum Lab](../screenshots/obsidian/quantum-lab.png) | Educational circuit illustration, not a trained model |
+| 6 | [Roadmap](roadmap.md) | Feature preparation, circuits, matched comparison and later hardware |
 
-“We have implemented classical AI modelling and three connected local interfaces. We compared multiple models and evaluated six frozen models on more than 130,000 externally collected WAF-selected requests. We are now preparing inputs for a controlled classical-versus-quantum comparison. Further independent validation is required before automatic protection.”
+## Closing (30 seconds)
 
-[All selected screenshots](../screenshots/README.md) · [Home](../README.md)
+“The next goal is a controlled classical-versus-quantum comparison. We are keeping the system in monitor-only mode until the scientific and operational evidence is stronger.”
+
+## Questions to discuss with faculty
+
+Confirm official project requirements, permitted publication scope, and authorized IBM Quantum resources for the later hardware stage. The initial simulator experiments do not depend on hardware access.
+
+[FAQ](faq.md) · [All selected screenshots](../screenshots/README.md) · [Home](../README.md)

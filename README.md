@@ -1,62 +1,70 @@
 # QAIC-P-0070 | Project Showcase
 
+![QAIC-P-0070 — academic research showcase. Classical demo implemented; quantum preparation in progress.](assets/visuals/cover.svg)
+
 **Quantum-Enhanced Intrusion and Malware Anomaly Detection**  
-Academic research prototype · Team GOTEI 05 · Progress snapshot: 11 December 2026
+Team GOTEI 05 · Academic research prototype · Progress snapshot: **11 December 2026**
 
-> Classical AI modelling and a three-application local demonstration are implemented. Quantum feature preparation is in progress. This is a research prototype, not a deployed security product.
+[Project status](docs/project-status.md) · [Visual summary](docs/visual-summary.md) · [Research results](docs/research-summary.md) · [Screenshots](screenshots/README.md) · [Faculty FAQ](docs/faq.md)
 
-## Project in simple terms
+## The project in one minute
 
-Web applications receive normal and potentially suspicious HTTP requests. Our project studies how machine learning can help identify suspicious patterns and whether a small quantum model can contribute to a future hybrid approach.
+A web application receives ordinary requests and potentially suspicious requests. We are investigating how classical machine learning can identify suspicious patterns and whether quantum machine learning can improve a future hybrid approach.
 
-The current scope is HTTP request-level research. Malware-file detection, automatic blocking and quantum advantage have not been demonstrated.
+**What works today:** a local storefront, a controlled request-testing lab, a security dashboard and an actual trained classical model connected to the shared backend. Quantum feature preparation is underway; the quantum classifier has not been trained.
+
+![Current implemented demonstration: storefront and lab feed a local API, classical scoring and OBSIDIAN monitoring.](assets/visuals/current-system.svg)
 
 ## Current progress
 
-| Area | Status |
+| Completed within scope | Ongoing | Planned |
+|---|---|---|
+| Primary dataset preparation | Compact quantum input study (04A) | Quantum circuits and classifiers |
+| Classical AI implementation | Independent reliability improvement | Matched classical–quantum comparison |
+| Three local interfaces and backend | Faculty review | Hybrid policy and authorized hardware validation |
+| Internal and external diagnostic studies (conditional passes) |  | Final independent evaluation and validated enforcement |
+
+| Research and demo evidence | Result |
+|---|---:|
+| Original primary dataset records | 108,883 |
+| Prepared training rows | 17,762 |
+| External WAF-selected requests evaluated | 130,298 |
+| External observed request templates | 14,962 |
+| Frozen models assessed externally | 6 |
+| Python regression tests passed at Phase 03D | 49 |
+| Primary UI pages reviewed at four viewport sizes | 16 |
+
+These are historical research and engineering counts, not a percentage of project completion. Read the [research summary](docs/research-summary.md) for the evaluation scope and limitations.
+
+## Explore the demonstration
+
+| FORM & CIRCUIT | SIGNAL LAB | OBSIDIAN |
+|---|---|---|
+| [![Storefront](screenshots/form-and-circuit/home.png)](screenshots/form-and-circuit/home.png) | [![Request testing workspace](screenshots/signal-lab/workspace.png)](screenshots/signal-lab/workspace.png) | [![Monitoring dashboard](screenshots/obsidian/overview.png)](screenshots/obsidian/overview.png) |
+| Ordinary browsing and simulated shopping | Controlled normal requests against the local demo | Request observations and classical research evidence |
+
+These are real historical browser captures, not live websites. [Open all six reviewed screenshots](screenshots/README.md).
+
+## Start here for faculty review
+
+| Page | What it explains |
 |---|---|
-| Dataset collection and preprocessing | Completed for the primary dataset |
-| Classical machine learning | Implemented and evaluated |
-| Three local demonstration websites | Implemented and verified |
-| Backend integration and actual classical inference | Implemented |
-| Internal model reliability study | Completed within its evaluation scope |
-| External diagnostic | 130,298 WAF-selected requests evaluated |
-| Quantum feature preparation | In progress |
-| Quantum circuit and model experiments | Planned |
-| Hybrid decision policy and automatic enforcement | Planned; currently monitor-only |
+| [Visual summary](docs/visual-summary.md) | One-page explanation with diagrams |
+| [Project status](docs/project-status.md) | Completed, ongoing and pending milestones |
+| [Development timeline](docs/timeline.md) | Phase-by-phase progress |
+| [Architecture](docs/architecture.md) | Current data flow and proposed quantum research |
+| [Research summary](docs/research-summary.md) | Dataset evidence, model metrics and limitations |
+| [Demonstration guide](docs/demo-guide.md) | How to present the three websites |
+| [Frequently asked questions](docs/faq.md) | Concise answers for faculty |
+| [Roadmap](docs/roadmap.md) | Upcoming research and IBM Quantum access |
+| [Screenshot gallery](screenshots/README.md) | Selected desktop and mobile captures |
 
-## Explore the showcase
+## Technology overview
 
-| Document | Contents |
-|---|---|
-| [Current project status](docs/project-status.md) | Completed, ongoing and pending work |
-| [Research summary](docs/research-summary.md) | Aggregate dataset and model evidence |
-| [Architecture](docs/architecture.md) | High-level implemented and planned data flow |
-| [Website demonstration](docs/demo-guide.md) | Three interfaces and a short faculty walkthrough |
-| [Screenshot gallery](screenshots/README.md) | Six reviewed historical screenshots |
-| [Next steps](docs/roadmap.md) | Quantum research and remaining validation |
+React · TypeScript · Python · FastAPI · scikit-learn · Jupyter · Git/GitHub. Qiskit-based simulator experiments are planned.
 
-## Demonstration preview
+## Research boundary
 
-### FORM & CIRCUIT
-A local demonstration storefront that generates ordinary browsing and shopping activity.
+This is a monitor-only HTTP research prototype, not a deployed security product. External false-positive rates and verified malicious recall remain unresolved. Malware-file detection, automatic blocking, quantum advantage and physical quantum results have not been demonstrated.
 
-![FORM & CIRCUIT demonstration storefront](screenshots/form-and-circuit/home.png)
-
-### SIGNAL LAB
-A controlled local request-testing interface for approved normal-traffic scenarios.
-
-![SIGNAL LAB local request workspace](screenshots/signal-lab/workspace.png)
-
-### OBSIDIAN
-A dashboard that displays historical local request events and classical AI research evidence.
-
-![OBSIDIAN monitoring dashboard](screenshots/obsidian/overview.png)
-
-## About this public repository
-
-This is a documentation-only showcase, not the software repository. It contains selected screenshots and aggregate research findings. The implementation, complete research history, raw datasets, individual request records, trained models, credentials and unpublished experiment details are not included.
-
-All images are historical browser captures, not a live service. Results are specific to the described evaluation cohorts. No open-source software license is granted by this showcase. Dataset links retain their respective publisher terms.
-
-Official organizer requirements and publication conditions still need confirmation by the academic team. No endorsement, competition approval, production readiness or quantum advantage is claimed.
+This documentation-only public showcase excludes software source, raw datasets, model artifacts, credentials, individual request records and unpublished implementation details. No open-source software license is granted here; linked datasets retain their publisher terms. Academic/organizer publication requirements remain to be confirmed.

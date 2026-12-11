@@ -1,34 +1,38 @@
 # Current project status
 
-**As of 11 December 2026**
+**Snapshot: 11 December 2026**
 
-## Objective
+The project investigates HTTP request-level intrusion detection and a future classical–quantum comparison. Its working demonstration is local and monitor-only.
 
-Investigate classical and quantum-enhanced detection of suspicious HTTP request patterns. Build a controlled demonstration and compare candidate models using reproducible evaluation rather than relying on accuracy alone.
+![Milestone timeline](../assets/visuals/progress-timeline.svg)
 
-## Work completed
+## Completed within scope
 
-| Phase | Work | Outcome |
-|---|---|---|
-| Foundation | Project structure, Python environment and evaluation plan | Ready for research |
-| 02–02C | Dataset ingestion, preparation and primary dataset verification | ModSec-WP v2 adopted; grouped partitions established |
-| 03 | Classical baseline models and evaluation | Trained and compared multiple models |
-| 03B | Richer request features and classical comparison | Improved development precision; recall remained limited |
-| UI-01/UI-01B | Three websites and shared backend | Verified local demonstration with real request events and model inference |
-| 03C | Internal reliability assessment | Conditional pass; threshold stability unresolved |
-| 03D | Frozen-model external diagnostic | Conditional pass; evaluated 130,298 WAF-selected requests |
-| 04A | Quantum input feature preparation | In progress; no completed result yet |
+| Workstream | Evidence |
+|---|---|
+| Research foundation | CPU-first environment, versioned project and evaluation plan |
+| Dataset preparation | Verified ModSec-WP v2; grouped training/development partitions |
+| Classical modelling | Multiple fitted and compared models; actual model integrated with the demo |
+| Three websites | Storefront, controlled testing lab, monitoring and research dashboard |
+| Backend integration | Real local request events and measured classical inference |
+| Phase 03C internal diagnostic | Conditional pass; threshold reliability unresolved |
+| Phase 03D external diagnostic | Conditional pass; 130,298 WAF-selected requests, six frozen models |
+| Engineering verification | 49 Python tests, TypeScript and all three builds passed at Phase 03D |
 
-At the Phase 03D checkpoint, 49 Python regression tests, TypeScript checks and three frontend builds were reported as passing. The earlier UI review covered 16 primary pages at four viewport sizes. These are historical engineering results, not a fresh test run for this showcase.
+The UI review covered 16 primary pages at four viewport sizes. These are reported historical checks, not a new execution for this showcase.
 
-## What can be demonstrated today
+## In progress
 
-A local storefront produces ordinary application requests. A controlled lab runs approved normal-traffic scenarios. A shared backend applies an existing trained classical model and retains sanitized local event information. The dashboard displays these events, measured inference timing and research summaries.
+Phase 04A: compare compact four-dimensional feature representations with existing classical references. This is preparation for a possible four-qubit simulator experiment, not quantum model training. There is no completed Phase 04A result in this snapshot.
 
-The Quantum Lab is an educational illustration. The prototype does not yet run a trained quantum model or automatically block attacks.
+Independent normal-traffic evidence and reliable low-false-positive operation remain unresolved.
 
-## Current research question
+## Pending
 
-Can a compact input representation support a fair classical-versus-quantum comparison? The current feature-preparation study is investigating this. A four-qubit simulator is the proposed initial experiment platform, with hardware evaluation subject to authorization.
+Quantum circuit verification, quantum model training, matched comparative experiments, possible hybrid integration, authorized hardware validation, and final independent evaluation. Automatic enforcement is not approved. Malware-file analysis is outside the implemented HTTP research scope.
 
-[Research summary](research-summary.md) · [Demonstration guide](demo-guide.md) · [Roadmap](roadmap.md) · [Home](../README.md)
+## Faculty review
+
+The [visual summary](visual-summary.md) explains the project in diagrams; the [demo guide](demo-guide.md) walks through the interfaces, and the [research summary](research-summary.md) explains the actual results.
+
+[Detailed timeline](timeline.md) · [Roadmap](roadmap.md) · [Home](../README.md)

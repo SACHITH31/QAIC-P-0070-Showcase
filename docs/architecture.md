@@ -19,7 +19,7 @@ The two input applications are separate, not sequential. The dashboard observes 
 | Local service | Python, FastAPI |
 | Classical research | scikit-learn |
 | Research visualization | Jupyter |
-| Planned quantum research | Qiskit-based simulator and authorized hardware evaluation |
+| Offline quantum research | Qiskit/Aer CPU simulation; hardware evaluation deferred |
 
 ## 2. Offline research workflow
 
@@ -35,12 +35,12 @@ flowchart TD
 
 Data used for model fitting must be separate from its own assessment. External request archives are offline diagnostic inputs, never replayed against real sites. The original final test stays isolated.
 
-## 3. Proposed quantum research
+## 3. Implemented offline quantum pilot
 
-![Planned matched classical–quantum comparison](../assets/visuals/quantum-plan.svg)
+![Completed one-rotation matched classical–quantum comparison](../assets/visuals/quantum-plan.svg)
 
-The goal is to investigate whether a small quantum model adds measurable value against matched classical controls using the same eligible data, comparable inputs and evaluation conditions. Simulator experiments come first. Physical hardware validation requires authorized access and is a separate research stage.
+The goal is to investigate whether a small quantum model adds measurable value against matched classical controls using the same eligible data, comparable inputs and evaluation conditions. One real CPU simulator rotation has been completed using a trained exact quantum fidelity SVC and matched linear/RBF controls. The quantum classifier operates offline, not in the live demo. Physical hardware validation requires authorized access and is a separate research stage.
 
-This is a proposed architecture; the quantum model and hybrid policy are not implemented or validated.
+The pilot did not demonstrate quantum advantage or reliable attack detection. Hybrid integration remains proposed. [Pilot evidence](simulator-pilot.md).
 
 [Visual summary](visual-summary.md) · [Roadmap](roadmap.md) · [Home](../README.md)

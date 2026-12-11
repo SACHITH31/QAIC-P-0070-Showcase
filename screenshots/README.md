@@ -28,6 +28,6 @@ Historical local demonstration counters and research information. Values are not
 
 ![Educational Quantum Lab](obsidian/quantum-lab.png)
 
-The quantum page is an educational illustration. It does not display results from a trained quantum classifier.
+The quantum page is an educational illustration. It does not display results from a trained quantum classifier. The separate offline [simulator pilot](../docs/simulator-pilot.md) was completed after these screenshots were captured; no quantum model is connected to the demonstration dashboard.
 
 [Demonstration guide](../docs/demo-guide.md) · [Visual summary](../docs/visual-summary.md) · [Home](../README.md)

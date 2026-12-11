@@ -49,13 +49,23 @@ Both figures use the original 5% calibration target, not a measured external FPR
 
 The external cohort lacks independently verified normal traffic, so external FPR, verified malicious recall, precision, F1 and deployment effectiveness remain unavailable. Similar coverage alone does not establish the adequacy of four-dimensional features.
 
-## 4. Engineering verification
+## 4. Simulator pilot (Phase 04A–04E)
+
+![Matched quantum pilot results and repeated-workload optimization](../assets/visuals/simulator-results.svg)
+
+A four-qubit CPU simulator classifier was trained and compared with matched linear and RBF controls in one real rotation. The disjoint fit, calibration and assessment groups contained 64, 32 and 32 templates respectively. Assessment had 16 normal and 16 attack-labelled templates. The quantum and RBF classifiers matched at 98.10% AP, but both had 0% attack recall at the frozen cutoffs. Linear recall was 31.25%. Zero observed false positives out of 16 normal templates does not establish a reliable low population FPR.
+
+The state-reuse benchmark improved median repeated two-row inference from 35.302 ms to 0.193 ms against a reference recomputing both states for every pair. This is CPU caching performance on a small repeated workload, not quantum advantage or physical hardware latency.
+
+[Full public simulator pilot summary](simulator-pilot.md).
+
+## 5. Engineering verification
 
 Phase 03D reported 49 passing Python tests, dependency checks, TypeScript and all three frontend builds. UI-01B reviewed 64 page/viewport combinations. This showcase update did not execute new training or application tests.
 
-## 5. Scientific takeaway
+## 6. Scientific takeaway
 
-Classical AI is implemented; research effectiveness remains limited. A controlled quantum comparison is the next research objective, subject to feature-study results. The demo remains monitor-only.
+Classical AI and an offline quantum simulator pilot are implemented; research effectiveness remains limited. Expanded grouped evaluation, calibration reliability and independent evidence are the next objectives. The demo remains monitor-only.
 
 **Dataset attribution:** Eko Sakti Pramukantoro, *WordPress Web Attack Audit Log Dataset (ModSec-WP)* v2, linked Zenodo deposit; Geza Lucz, Thirty-Day HTTP v1, linked Zenodo deposit. See the [collection and anonymization paper](https://www.mdpi.com/2306-5729/10/11/186). Publisher terms apply.
 
